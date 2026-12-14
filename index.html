@@ -1,11 +1,45 @@
 <!DOCTYPE html>
 <html lang="es">
   <head>
-    <title>Radio Azote — El podcast de la Alcarria Madrileña</title>
+    <title>Radio Azote | Podcast de humor, historia y música punk de la Alcarria Madrileña</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Radio Azote: un menú degustación con toda la artillería: cultura, historia, leyendas, curiosidades y música, con humor de alta graduación y denominación de origen Alcarria Madrileña.">
+    <meta name="description" content="Radio Azote: podcast de humor de la Alcarria Madrileña. Historia, leyendas locales, música punk-rock y noticias absurdas de los pueblos de la comarca de Henares y Guadalajara. Escucha en Spotify, Apple Podcasts, Amazon Music e iVoox.">
+    <meta name="keywords" content="radio azote, podcast humor español, podcast español, historia local, leyendas de madrid, música punk rock español, comarca de henares, alcarria, guadalajara, nuevo baztán, podcast de comedia">
     <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Tarjeta social (Open Graph / Twitter) y canonical con el dominio real -->
+    <link rel="canonical" href="https://radioazote.azoteradio.workers.dev/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Radio Azote">
+    <meta property="og:url" content="https://radioazote.azoteradio.workers.dev/">
+    <meta property="og:title" content="Radio Azote | Podcast de humor de la Alcarria Madrileña">
+    <meta property="og:description" content="Historia, leyendas, música punk-rock y noticias absurdas de la comarca de Henares. Un menú degustación con humor de alta graduación y denominación de origen Alcarria Madrileña.">
+    <meta property="og:image" content="https://radioazote.azoteradio.workers.dev/images/hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Radio Azote | Podcast de humor de la Alcarria Madrileña">
+    <meta name="twitter:description" content="Historia, leyendas, música punk-rock y noticias absurdas de la comarca de Henares.">
+    <meta name="twitter:image" content="https://radioazote.azoteradio.workers.dev/images/hero.jpg">
+
+    <!-- Datos estructurados (schema.org) para buscadores -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PodcastSeries",
+      "name": "Radio Azote",
+      "alternateName": "Azote Radio",
+      "description": "Podcast de humor de la Alcarria Madrileña: historia local, leyendas, música punk-rock, noticias absurdas y tertulia de la comarca de Henares.",
+      "inLanguage": "es",
+      "url": "https://open.spotify.com/show/5dIwLpUdkXYRwtLYkbFjW8",
+      "image": "https://radioazote.azoteradio.workers.dev/images/logo.png",
+      "author": [
+        {"@type": "Person", "name": "Olga"},
+        {"@type": "Person", "name": "Kerman"},
+        {"@type": "Person", "name": "Juanma"}
+      ]
+    }
+    </script>
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,700,900">
     <link rel="stylesheet" href="fonts/icomoon/style.css">
@@ -15,6 +49,8 @@
     <style>
       /* ===== Paleta Radio Azote: gris muy oscuro + acento rojo de la plantilla (#f23a2e) ===== */
       body{background:#16191e;color:#c9ced6}
+      /* Capa negra más densa sobre la imagen del hero para legibilidad */
+      .site-blocks-cover.overlay:before{background:rgba(0,0,0,.65)}
       a{color:#e8ecf1}
       a:hover{color:#f23a2e}
       .site-navbar .site-menu li.active a{color:#f23a2e}
