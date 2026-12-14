@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Episodios — Radio Azote</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Todos los episodios de Radio Azote, el podcast de la Alcarria Madrileña: historia, leyendas, música y noticias absurdas.">
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,700,900">
+    <link rel="stylesheet" href="fonts/icomoon/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      /* ===== Paleta Radio Azote: gris muy oscuro + acento rojo de la plantilla (#f23a2e) ===== */
+      body{background:#16191e;color:#c9ced6}
+      a{color:#e8ecf1}
+      a:hover{color:#f23a2e}
+      .site-navbar .site-menu li.active a{color:#f23a2e}
+      .site-section-heading{color:#fff}
+      .site-footer{background:#212428}
+      .site-footer p{color:#9aa2ac}
+      .site-footer a{color:#b6bcc6}
+      .site-footer a:hover{color:#f23a2e}
+
+      .logo-nav{display:inline-flex;align-items:center;gap:.6rem}
+      .logo-nav img{width:44px;height:44px;border-radius:8px}
+
+      /* Cabecera de la página */
+      .hero-legal{background:#1d2126;padding:5em 0;border-bottom:1px solid #2a2f36}
+      .hero-legal h1{color:#fff;font-weight:700}
+      .hero-legal p{color:#9aa2ac}
+
+      /* Tarjetas de episodio */
+      .ep-card{background:#21252b;border-radius:10px;overflow:hidden;height:100%;box-shadow:0 2px 12px rgba(0,0,0,.35)}
+      .ep-card img{width:100%;height:220px;object-fit:cover;display:block}
+      .ep-sin-portada{width:100%;height:220px;background:#2a2f36;display:flex;align-items:center;justify-content:center;font-size:3rem;color:#f23a2e}
+      .ep-body{padding:1.25rem}
+      .ep-meta{color:#8b949e;font-size:.85rem;margin-bottom:.5rem;text-transform:uppercase;letter-spacing:.08em}
+      .ep-title a{font-weight:700;color:#e8ecf1}
+      .ep-title a:hover{color:#f23a2e}
+      .ep-desc{color:#a7b0ba;font-size:.95rem}
+      .ep-escuchar{display:inline-block;margin-top:.5rem;color:#f23a2e;font-weight:600;font-size:.9rem}
+      .ep-aviso{background:#21252b;border-radius:10px;padding:1.5rem;color:#a7b0ba;text-align:center}
+      .ep-aviso a{color:#f23a2e;font-weight:700}
+
+      .iframe-wrap iframe{width:100%;border:0;border-radius:12px;min-height:352px}
+    </style>
+  </head>
+  <body>
+
+  <div class="site-wrap">
+
+    <div class="site-mobile-menu">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close mt-3">
+          <span class="icon-close2 js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+    <header class="site-navbar py-4 absolute transparent" role="banner">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-3">
+            <a href="index.html" class="logo-nav text-white h2">
+              <img src="images/logo.png" alt="Logo de Radio Azote">
+              <span>Radio Azote</span>
+            </a>
+          </div>
+          <div class="col-9">
+            <nav class="site-navigation position-relative text-right text-md-right" role="navigation">
+              <div class="d-inline-block ml-md-0 mr-auto py-3"><a href="#" class="site-menu-toggle js-menu-toggle text-white"><span class="icon-menu h3"></span></a></div>
+              <ul class="site-menu js-clone-nav d-none">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="active"><a href="episodios.html">Episodios</a></li>
+                <li><a href="index.html#equipo">El equipo</a></li>
+                <li><a href="index.html#escucha">Escucha</a></li>
+                <li><a href="mailto:azoteradio@gmail.com">Contacto</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Cabecera de página -->
+    <div class="hero-legal">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12 text-center">
+            <h1>Todos los episodios</h1>
+            <p class="mb-0">La lista se carga automáticamente desde el feed del podcast: cada nuevo programa aparece aquí en cuanto se publica.</p>
+            <p class="mt-2 mb-0" id="ep-contador">Cargando…</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reproductor del programa completo -->
+    <div class="site-section site-section-sm">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <h2 class="site-section-heading mb-4">Escucha el programa</h2>
+            <div class="iframe-wrap">
+              <iframe src="https://open.spotify.com/embed/show/5dIwLpUdkXYRwtLYkbFjW8?utm_source=generator" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lista de episodios (dinámica desde el RSS) -->
+    <div class="site-section">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-md-12">
+            <h2 class="site-section-heading">Episodios</h2>
+          </div>
+        </div>
+        <div class="row" id="ep-todos">
+          <div class="col-md-12">
+            <div class="ep-aviso">Cargando episodios…</div>
+          </div>
+        </div>
+        <noscript>
+          <div class="col-md-12">
+            <div class="ep-aviso">Para ver la lista completa de episodios, activa JavaScript o
+            <a href="https://open.spotify.com/show/5dIwLpUdkXYRwtLYkbFjW8" target="_blank" rel="noopener">escúchala en Spotify</a>.</div>
+          </div>
+        </noscript>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="mb-4">
+              <h2 class="footer-heading">Radio Azote</h2>
+              <p>Podcast de humor y entretenimiento de la Alcarria Madrileña. Presentado por Olga, Kerman y Juanma.</p>
+              <ul class="list-unstyled">
+                <li><a href="mailto:azoteradio@gmail.com"><span class="icon-envelope mr-2"></span> azoteradio@gmail.com</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="mb-4">
+              <h2 class="footer-heading">Enlaces</h2>
+              <ul class="list-unstyled">
+                <li><a href="index.html"><span class="icon-chevron-right mr-2"></span> Inicio</a></li>
+                <li><a href="index.html#equipo"><span class="icon-chevron-right mr-2"></span> El equipo</a></li>
+                <li><a href="index.html#escucha"><span class="icon-chevron-right mr-2"></span> Escucha</a></li>
+                <li><a href="politica-privacidad.html"><span class="icon-chevron-right mr-2"></span> Política de privacidad</a></li>
+                <li><a href="terminos-uso.html"><span class="icon-chevron-right mr-2"></span> Términos de uso</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12">
+            <p>
+              Copyright © 2026 Radio Azote. All rights reserved.<br>
+              Parte del contenido ha sido generado total o parcialmente por inteligencia artificial.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/episodios.js"></script>
+  <script>if (typeof AOS !== 'undefined') { AOS.init({duration: 800, easing: 'ease-in-out', once: true}); }</script>
+
+  </body>
+</html>
